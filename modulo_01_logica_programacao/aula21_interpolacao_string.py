@@ -6,5 +6,5 @@
 
 nome = 'Paulo'
 preco = 100.95897643
-variavel = '%s o preço total foi R$%f' % (nome, preco)
+variavel = '%s o preço total foi R$%.2f' % (nome, preco)
 print(variavel)
