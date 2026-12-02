@@ -8,3 +8,5 @@ nome = 'Paulo'
 preco = 100.95897643
 variavel = '%s o preço total foi R$%.2f' % (nome, preco)
 print(variavel)
+print('O hexadecimal de %d é %04X' % (1253, 1235))
+print('O hexadecimal de %d é %08x' % (1253, 1235))
