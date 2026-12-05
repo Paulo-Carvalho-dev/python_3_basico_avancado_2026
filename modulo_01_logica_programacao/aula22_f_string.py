@@ -12,7 +12,7 @@ x ou X - Hexadecimal
 = - Força o número a aparecer antes dos zeros
 Sinal - + ou -
 Ex.: 0>-100,.1f
-Conversion flags - !r !s !a 
+Conversion flags - !r !s !a __repr__
 """
 
 variavel = ('ABC')
@@ -27,3 +27,4 @@ print(f'{1000.556655:+.1f}')
 print(f'{1000.556655:0>+10.1f}')
 print(f'{1000.556655:0=+10.1f}')
 print(f'O Hexadecimal de 3544 é {3544:08x}')
+print(f'{variavel!r}')
