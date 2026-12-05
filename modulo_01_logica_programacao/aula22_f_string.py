@@ -17,5 +17,7 @@ Conversion flags - !r !s !a
 
 variavel = ('ABC')
 print(f'{variavel}')
-print(f'.{variavel:>10}') # Fazendo um peding (preen)
- 
+print(f'.{variavel:>10}') # Fazendo um peding (preenchendo a esquerda)
+print(f'{variavel:<10}.') # Fazendo um peding (preenchendo a direita)
+print(f'{variavel:^10}.') # Fazendo um peding (preenchendo centro)
+print(f'{variavel:$>10}.') # Fazendo um peding (preenchendo com outro caractere)
