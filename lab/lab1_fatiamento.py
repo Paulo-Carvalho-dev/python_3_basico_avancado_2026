@@ -22,7 +22,8 @@ print(len(variavel), 'caractere, tamaho da string')
 
 # Sintaxe completo do fatiamento em Python
 forma_sintaxe = variavel[0:len(variavel):1]
-forma_sintaxe_2 = variavel[0:24:1]
+forma_sintaxe_2 = variavel[0:23:1]
+print(len(variavel) == 24)
 print(forma_sintaxe)
 print(forma_sintaxe_2)
 
