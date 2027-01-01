@@ -3,10 +3,12 @@ https://docs.python.org/pt-br/3/library/stdtypes.html
 Imutáveis que vimos: str, int, float, bool
 """
 
-string = 'Paulo Carvalho'
+string = 'paulo Carvalho'
 
 # Nova string
-outra_variavel = f'{string[:4]}abc{string[5:]}'
+# outra_variavel = f'{string[:4]}abc{string[5:]}'
 
-# string[3] = 'AA'
-print(outra_variavel)
+# # string[3] = 'AA'
+# print(string)
+# print(outra_variavel)
+print(string.capitalize())
