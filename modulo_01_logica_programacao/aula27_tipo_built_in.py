@@ -11,4 +11,5 @@ string = 'paulo Carvalho'
 # # string[3] = 'AA'
 # print(string)
 # print(outra_variavel)
-print(string.capitalize())
+# print(string.capitalize())
+print(string.zfill(100))
